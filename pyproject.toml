@@ -154,7 +154,7 @@ django_find_project = false
 
 # bump-my-version
 [tool.bumpversion]
-current_version = "0.3.17"
+current_version = "0.3.18"
 commit = true
 tag = true
 allow_dirty = true
